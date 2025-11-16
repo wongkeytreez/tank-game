@@ -1,0 +1,19 @@
+{
+  "name": "alith.io",
+  "version": "0.0.3",
+  "description": "alith.io",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.17.3",
+    "https": "^1.0.0",
+    "nedb": "^1.8.0",
+    "nodemon": "^2.0.15",
+    "socket.io": "^4.4.1"
+  }
+}
